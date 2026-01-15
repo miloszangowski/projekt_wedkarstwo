@@ -1,0 +1,138 @@
+/* KOLORY OGÓLNE */
+body {
+    margin: 0;
+    background-color: #1b1b1b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* BANER */
+.baner {
+    height: 65vh;
+    background: url('https://images.unsplash.com/photo-1504472060744-7014c05ee285') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    text-shadow: 0 0 20px black;
+}
+
+#naglowek {
+    font-size: 55px;
+    opacity: 0;
+    transition: 1.3s;
+}
+
+.podtytul {
+    font-size: 20px;
+    opacity: 0;
+    transition: 1.8s;
+}
+
+/* NAWIGACJA */
+nav {
+    background: #242424;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    border-bottom: 3px solid #68c07c;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c3f7d5;
+    margin: 0 20px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* SEKCJE */
+.sekcja {
+    padding: 60px 15%;
+    background: #1f1f1f;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+/* Płynne pojawianie sekcji */
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+
+/* Usługi – delikatne opóźnienie */
+.fade2 {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1.2s;
+}
+
+/* GALERIA */
+.galeria {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 250px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* POWIĘKSZENIE */
+.powiekszenie {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.powiekszenie img {
+    width: 70%;
+    border: 3px solid #68c07c;
+    border-radius: 10px;
+}
+
+/* FORMULARZ */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: 1px solid #68c07c;
+    border-radius: 5px;
+    background: #2a2a2a;
+    color: white;
+}
+
+/* PRZYCISK */
+.przycisk {
+    background: #68c07c;
+    color: #1b1b1b;
+    padding: 12px 25px;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.przycisk:hover {
+    background: #7fe393;
+}

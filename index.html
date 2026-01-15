@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <title>Moje Hobby – Wędkarstwo</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="skrypt.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="baner">
+        <h1 id="naglowek">Moje Hobby – Wędkarstwo</h1>
+        <p class="podtytul">Spokój • Natura • Pasja</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#o-mnie">O mnie</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#uslugi">Usługi</a>
+    <a href="#kontakt">Kontakt</a>
+</nav>
+
+<section id="o-mnie" class="sekcja fade">
+    <h2>O mnie</h2>
+    <p>
+        Wędkarstwo to moja przestrzeń spokoju, miejsce, w którym mogę oderwać się od codzienności i złapać głęboki oddech.
+Z każdą wyprawą nad wodę czuję, jak stres powoli znika, a ja zaczynam skupiać się tylko na otaczającej mnie naturze — falach, wietrze i ciszy.
+    </p>
+
+    <button id="przycisk-opis" class="przycisk">Pokaż więcej</button>
+
+    <div id="dodatkowy-opis" class="sekcja-ukryta">
+        <p>
+            Swoją przygodę zaczynałem od prostych zasiadek z rodziną, a dziś wędkarstwo jest dla mnie nie tylko hobby, ale też sposobem na rozwijanie cierpliwości, obserwacji i techniki. Uwielbiam testować nowe przynęty, poznawać zachowania ryb i odkrywać miejsca, które potrafią zaskoczyć nawet doświadczonego wędkarza.
+
+Najbardziej cenię te chwile, gdy świt powoli odsłania taflę wody, a ja siedzę nad brzegiem i czekam na pierwsze branie.
+To momenty, które trudno porównać z czymkolwiek innym — i właśnie dlatego wędkarstwo stało się tak ważną częścią mojego życia.
+        </p>
+    </div>
+</section>
+
+<section id="galeria" class="sekcja fade">
+    <h2>Galeria</h2>
+    <div class="galeria">
+        <img src="img/1.jpg">
+        <img src="img/2.jpg">
+        <img src="img/3.jpg">
+    </div>
+</section>
+
+<div id="powiekszenie" class="powiekszenie">
+    <img id="zdjecie-powiekszone">
+</div>
+
+<section id="uslugi" class="sekcja fade">
+    <h2>Usługi</h2>
+    <div class="usluga fade2">🎣 Usługa 1 – Pomoc dla początkujących wędkarzy
+
+Wędkarstwo to piękne hobby, ale początki potrafią być trudne — ogrom sprzętu, różne techniki, rodzaje przynęt i tysiące porad w internecie.
+Dlatego oferuję kompleksową pomoc dla osób zaczynających swoją przygodę z łowieniem ryb.
+
+Podczas wspólnego spotkania omawiamy wszystko, co najważniejsze:
+– jak dobrać odpowiednią wędkę, kołowrotek i żyłkę,
+– jakie przynęty sprawdzają się w określonych warunkach,
+– jak nauczyć się poprawnie zarzucać zestaw,
+– gdzie warto łowić o różnych porach roku.
+
+Celem jest to, żebyś już po pierwszym spotkaniu poczuł pewność i radość z wędkowania, zamiast frustracji i chaosu.</div>
+        <hr><br>
+    <div class="usluga fade2">🎣 Usługa 2 – Wspólne wyprawy nad jezioro
+
+Ta usługa jest idealna dla osób, które chcą nauczyć się czegoś w praktyce.
+Teoria jest ważna, ale to nad wodą zdobywa się najcenniejsze doświadczenia.
+
+Podczas takiej wyprawy:
+– wspólnie wybieramy miejsce i odpowiedni sprzęt,
+– pokazuję, jak przygotować zestaw od podstaw,
+– tłumaczę, jak czytać wodę, pogodę i zachowanie ryb,
+– uczę metod łowienia: grunt, spławik, spinning (zależnie od tego, co wybierzesz),
+– analizujemy brania i dopasowujemy taktykę.
+
+To nie są zwykłe „zajęcia”.
+To pełne wrażeń spotkanie w naturze, po którym poczujesz prawdziwą satysfakcję z łowienia i zdobędziesz praktykę, której nie da żadna książka.</div>
+<hr><br>
+    <div class="usluga fade2">🎣 Usługa 3 – Wskazywanie najlepszych miejsc wędkarskich
+
+Każdy wędkarz wie, że wybór odpowiedniego miejsca potrafi zdecydować o sukcesie całej wyprawy.
+Dlatego oferuję pomoc w znalezieniu lokalnych łowisk, które naprawdę mają potencjał — nie są zatłoczone, są zadbane i regularnie dają piękne ryby.
+
+W ramach usługi:
+– polecam miejsca idealne na konkretne gatunki,
+– omawiam najlepsze godziny i warunki do łowienia,
+– podpowiadam, jakie techniki działają tam najlepiej,
+– udostępniam praktyczne wskazówki dotyczące stanowisk, głębokości i podwodnych struktur.
+
+Moje rekomendacje opierają się na rzeczywistym doświadczeniu, a nie na przypadkowych opiniach z internetu.</div>
+<hr><br>
+</section>
+
+<section id="kontakt" class="sekcja fade">
+    <h2>Kontakt</h2>
+
+    <form id="formularz">
+        <input id="pole-imie" type="text" placeholder="Twoje imię">
+        <input id="pole-email" type="email" placeholder="E-mail">
+        <textarea id="pole-wiadomosc" placeholder="Wiadomość"></textarea>
+        <button class="przycisk" type="submit">Wyślij</button>
+    </form>
+
+    <p id="komunikat"></p>
+</section>
+
+</body>
+</html>
